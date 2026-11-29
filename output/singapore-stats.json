@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": 1795891969,
-  "raw_unique": 3833,
-  "resolved": 3263,
-  "geoip_singapore_after_cdn_filter": 71,
-  "tcp_alive": 56,
-  "real_xray_tested": 56,
+  "generated_at_utc": 1795912255,
+  "raw_unique": 3901,
+  "resolved": 3332,
+  "geoip_singapore_after_cdn_filter": 74,
+  "tcp_alive": 55,
+  "real_xray_tested": 55,
   "real_xray_alive": 2,
   "published": 2,
   "source_stats": {
@@ -12,7 +12,7 @@
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 23,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 9,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 14,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
@@ -24,13 +24,13 @@
       "isp": "BrainStorm Network, Inc",
       "org": "Oneprovider.com",
       "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 199.5,
+      "tcp_ping_ms": 181.2,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 1569.3
+        "latency_ms": 1447.7
       },
-      "real_latency_ms": 1569.3
+      "real_latency_ms": 1447.7
     },
     {
       "uri": "vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21001?fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=a51c3ccb2320024a&sni=www.cloudflare.com&type=tcp#SG",
@@ -39,13 +39,13 @@
       "isp": "BrainStorm Network, Inc",
       "org": "Oneprovider.com",
       "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 199.7,
+      "tcp_ping_ms": 181.6,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 1572.0
+        "latency_ms": 1448.7
       },
-      "real_latency_ms": 1572.0
+      "real_latency_ms": 1448.7
     }
   ]
 }
