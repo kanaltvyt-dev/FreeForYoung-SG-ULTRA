@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": 1795974203,
-  "raw_unique": 3852,
-  "resolved": 3228,
-  "geoip_singapore_after_cdn_filter": 55,
+  "generated_at_utc": 1795996906,
+  "raw_unique": 3841,
+  "resolved": 3318,
+  "geoip_singapore_after_cdn_filter": 51,
   "tcp_alive": 36,
   "real_xray_tested": 36,
   "real_xray_alive": 0,
@@ -12,9 +12,9 @@
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 24,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 8,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 16,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
-    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
+    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 99
   },
   "servers": []
 }
