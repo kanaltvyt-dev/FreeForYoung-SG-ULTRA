@@ -1,171 +1,20 @@
 {
-  "generated_at_utc": 1796563061,
-  "raw_unique": 3854,
-  "resolved": 3164,
-  "geoip_singapore_after_cdn_filter": 104,
-  "tcp_alive": 100,
-  "real_xray_tested": 100,
-  "real_xray_alive": 31,
-  "published": 10,
+  "generated_at_utc": 1796593630,
+  "raw_unique": 3869,
+  "resolved": 3154,
+  "geoip_singapore_after_cdn_filter": 32,
+  "tcp_alive": 27,
+  "real_xray_tested": 27,
+  "real_xray_alive": 0,
+  "published": 0,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 26,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 12,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 10,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
-  "servers": [
-    {
-      "uri": "vless://49b91402-f8e3-4390-9d7b-b7eddc2684a4@47.84.226.221:443?security=reality&type=tcp&sni=www.samsung.com&fp=chrome&flow=xtls-rprx-vision&sid=e1c483f9d4437d42&pbk=gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo#SG",
-      "ip": "47.84.226.221",
-      "city": "Singapore",
-      "isp": "Alibaba.com LLC",
-      "org": "Delta Centric LLC, Zenlayer Inc",
-      "as": "AS45102 Alibaba (US) Technology Co., Ltd.",
-      "tcp_ping_ms": 207.2,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 848.8
-      },
-      "real_latency_ms": 848.8
-    },
-    {
-      "uri": "vless://96288035-2526-4bc6-83f2-efbe3814d6c3@45.32.126.249:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk&security=reality&sid=aac3e885ab704d81&sni=www.microsoft.com&type=tcp#SG",
-      "ip": "45.32.126.249",
-      "city": "Singapore",
-      "isp": "The Constant Company",
-      "org": "Vultr Holdings, LLC",
-      "as": "AS20473 The Constant Company, LLC",
-      "tcp_ping_ms": 1216.9,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 852.4
-      },
-      "real_latency_ms": 852.4
-    },
-    {
-      "uri": "vless://96288035-2526-4bc6-83f2-efbe3814d6c3@45.32.126.249:443?encryption=none&flow=xtls-rprx-vision&pbk=4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk&security=reality&sid=aac3e885ab704d81&sni=www.microsoft.com&type=tcp#🇸🇬",
-      "ip": "45.32.126.249",
-      "city": "Singapore",
-      "isp": "The Constant Company",
-      "org": "Vultr Holdings, LLC",
-      "as": "AS20473 The Constant Company, LLC",
-      "tcp_ping_ms": 1215.3,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 854.5
-      },
-      "real_latency_ms": 854.5
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#@VPsave",
-      "ip": "149.88.106.72",
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 205.4,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 866.7
-      },
-      "real_latency_ms": 866.7
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20473961",
-      "ip": "149.88.106.72",
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 206.7,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 871.6
-      },
-      "real_latency_ms": 871.6
-    },
-    {
-      "uri": "vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21002?fp=random&path=%2F&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=d9a6b52e98121db2&sni=www.cloudflare.com&type=tcp#SG",
-      "ip": "103.106.229.177",
-      "city": "Singapore",
-      "isp": "BrainStorm Network, Inc",
-      "org": "Oneprovider.com",
-      "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 207.0,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1141.0
-      },
-      "real_latency_ms": 1141.0
-    },
-    {
-      "uri": "vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?fp=chrome&host=www.cloudflare.com&path=%2F&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=a51c3ccb2320024a&sni=www.cloudflare.com&type=tcp#SG",
-      "ip": "103.106.229.177",
-      "city": "Singapore",
-      "isp": "BrainStorm Network, Inc",
-      "org": "Oneprovider.com",
-      "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 204.2,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1143.2
-      },
-      "real_latency_ms": 1143.2
-    },
-    {
-      "uri": "vless://75c5f51b-d548-4eab-a26e-aa10fc3dbc7b@147.93.173.45:10444?security=reality&type=tcp&packetEncoding=xudp&sni=video.yandex.ru&fp=chrome&flow=xtls-rprx-vision&sid=8debcf36f1cc69ff&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC",
-      "ip": "147.93.173.45",
-      "city": "Singapore",
-      "isp": "Contabo Asia Private Limited",
-      "org": "Contabo GmbH",
-      "as": "AS141995 Contabo Asia Private Limited",
-      "tcp_ping_ms": 207.7,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1443.9
-      },
-      "real_latency_ms": 1443.9
-    },
-    {
-      "uri": "vless://75c5f51b-d548-4eab-a26e-aa10fc3dbc7b@147.93.173.45:10444?security=reality&encryption=none&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=video.yandex.ru&sid=8debcf36f1cc69ff#🔥Join+Telegram:@Farah_VPN🟣",
-      "ip": "147.93.173.45",
-      "city": "Singapore",
-      "isp": "Contabo Asia Private Limited",
-      "org": "Contabo GmbH",
-      "as": "AS141995 Contabo Asia Private Limited",
-      "tcp_ping_ms": 209.5,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1491.2
-      },
-      "real_latency_ms": 1491.2
-    },
-    {
-      "uri": "vless://f4ca59b2-767d-3425-8dfc-95a96a0e6802@140.245.113.33:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&pbk=tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY&security=reality&sid=c940a3b6d60b8611&sni=learn.microsoft.com&type=tcp#SG",
-      "ip": "140.245.113.33",
-      "city": "Singapore",
-      "isp": "Oracle Corporation",
-      "org": "Oracle Cloud Infrastructure (ap-singapore-1)",
-      "as": "AS31898 Oracle Corporation",
-      "tcp_ping_ms": 2309.6,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 2356.4
-      },
-      "real_latency_ms": 2356.4
-    }
-  ]
+  "servers": []
 }
