@@ -1,51 +1,51 @@
 {
-  "generated_at_utc": 1797352960,
-  "raw_unique": 3890,
-  "resolved": 3201,
-  "geoip_singapore_after_cdn_filter": 37,
-  "tcp_alive": 32,
-  "real_xray_tested": 32,
-  "real_xray_alive": 7,
-  "published": 4,
+  "generated_at_utc": 1797408003,
+  "raw_unique": 3895,
+  "resolved": 3166,
+  "geoip_singapore_after_cdn_filter": 48,
+  "tcp_alive": 43,
+  "real_xray_tested": 43,
+  "real_xray_alive": 9,
+  "published": 6,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
-    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 14,
+    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 12,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 12,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 11,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
   "servers": [
     {
-      "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@OutlineReleasedKey",
-      "ip": "45.135.228.80",
-      "city": "Singapore",
-      "isp": "G-Core Labs S.A.",
-      "org": "GCL",
-      "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 192.3,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 780.5
-      },
-      "real_latency_ms": 780.5
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%9A%80%40flyv2ray",
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6",
       "ip": "149.88.106.72",
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
       "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 193.9,
+      "tcp_ping_ms": 167.4,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 781.1
+        "latency_ms": 688.0
       },
-      "real_latency_ms": 781.1
+      "real_latency_ms": 688.0
+    },
+    {
+      "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&encryption=none&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=e148f71a25c7f167#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC",
+      "ip": "66.90.116.78",
+      "city": "Singapore",
+      "isp": "FDCservers.net",
+      "org": "FDCservers.net",
+      "as": "AS30058 FDCservers.net",
+      "tcp_ping_ms": 165.7,
+      "real_test": {
+        "ok": true,
+        "successful_requests": 2,
+        "latency_ms": 691.0
+      },
+      "real_latency_ms": 691.0
     },
     {
       "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@OutlineReleasedKey",
@@ -54,28 +54,58 @@
       "isp": "G-Core Labs S.A.",
       "org": "GCL",
       "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 198.2,
+      "tcp_ping_ms": 174.2,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 781.5
+        "latency_ms": 691.6
       },
-      "real_latency_ms": 781.5
+      "real_latency_ms": 691.6
     },
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6",
+      "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net",
+      "ip": "45.135.228.80",
+      "city": "Singapore",
+      "isp": "G-Core Labs S.A.",
+      "org": "GCL",
+      "as": "AS199524 G-Core Labs S.A.",
+      "tcp_ping_ms": 168.4,
+      "real_test": {
+        "ok": true,
+        "successful_requests": 2,
+        "latency_ms": 695.4
+      },
+      "real_latency_ms": 695.4
+    },
+    {
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%9A%80%40flyv2ray",
       "ip": "149.88.106.72",
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
       "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 187.0,
+      "tcp_ping_ms": 169.4,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 803.6
+        "latency_ms": 705.2
       },
-      "real_latency_ms": 803.6
+      "real_latency_ms": 705.2
+    },
+    {
+      "uri": "vless://7d4a8e01-a063-4745-a791-e24233a14a5d@sg.075661.xyz:47776?security=reality&encryption=none&pbk=-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=d819a4be9016#🇸🇬",
+      "ip": "146.235.18.14",
+      "city": "Singapore",
+      "isp": "Oracle Corporation",
+      "org": "Oracle Cloud Infrastructure (ap-singapore-1)",
+      "as": "AS31898 Oracle Corporation",
+      "tcp_ping_ms": 2240.2,
+      "real_test": {
+        "ok": true,
+        "successful_requests": 2,
+        "latency_ms": 1275.1
+      },
+      "real_latency_ms": 1275.1
     }
   ]
 }
