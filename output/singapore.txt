@@ -6,9 +6,7 @@
 #ping-type: proxy
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #ping-result: time
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@pass_net
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6
-vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&encryption=none&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=e148f71a25c7f167#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@OutlineReleasedKey
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%9A%80%40flyv2ray
-vless://7d4a8e01-a063-4745-a791-e24233a14a5d@sg.075661.xyz:47776?security=reality&encryption=none&pbk=-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=d819a4be9016#🇸🇬
