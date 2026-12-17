@@ -1,66 +1,36 @@
 {
-  "generated_at_utc": 1797468849,
-  "raw_unique": 3908,
-  "resolved": 3056,
-  "geoip_singapore_after_cdn_filter": 81,
-  "tcp_alive": 76,
-  "real_xray_tested": 76,
-  "real_xray_alive": 24,
-  "published": 10,
+  "generated_at_utc": 1797491388,
+  "raw_unique": 3914,
+  "resolved": 3090,
+  "geoip_singapore_after_cdn_filter": 46,
+  "tcp_alive": 41,
+  "real_xray_tested": 41,
+  "real_xray_alive": 6,
+  "published": 3,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
-    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 16,
+    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 30,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 12,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 15,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
   "servers": [
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🔥Join+Telegram:@Farah_VPN🟣",
-      "ip": "149.88.106.72",
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 196.6,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 799.5
-      },
-      "real_latency_ms": 799.5
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6",
-      "ip": "149.88.106.72",
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 197.0,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 800.0
-      },
-      "real_latency_ms": 800.0
-    },
-    {
-      "uri": "trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#🇸🇬",
+      "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net",
       "ip": "45.135.228.80",
       "city": "Singapore",
       "isp": "G-Core Labs S.A.",
       "org": "GCL",
       "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 197.3,
+      "tcp_ping_ms": 225.1,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 801.3
+        "latency_ms": 896.2
       },
-      "real_latency_ms": 801.3
+      "real_latency_ms": 896.2
     },
     {
       "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@OutlineReleasedKey",
@@ -69,103 +39,28 @@
       "isp": "G-Core Labs S.A.",
       "org": "GCL",
       "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 196.3,
+      "tcp_ping_ms": 219.1,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 802.0
+        "latency_ms": 897.0
       },
-      "real_latency_ms": 802.0
+      "real_latency_ms": 897.0
     },
     {
-      "uri": "vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&type=tcp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=0123456789abcdef&pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc#🇸🇬19",
-      "ip": "43.163.97.118",
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6",
+      "ip": "149.88.106.72",
       "city": "Singapore",
-      "isp": "Shenzhen Tencent Computer Systems Company Limited",
-      "org": "",
-      "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-      "tcp_ping_ms": 197.2,
+      "isp": "Datacamp Limited",
+      "org": "Datacamp Limited",
+      "as": "AS212238 Datacamp Limited",
+      "tcp_ping_ms": 219.1,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 807.0
+        "latency_ms": 1174.9
       },
-      "real_latency_ms": 807.0
-    },
-    {
-      "uri": "vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&encryption=none&pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=0123456789abcdef#@VPsave",
-      "ip": "43.163.97.118",
-      "city": "Singapore",
-      "isp": "Shenzhen Tencent Computer Systems Company Limited",
-      "org": "",
-      "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-      "tcp_ping_ms": 197.0,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 807.7
-      },
-      "real_latency_ms": 807.7
-    },
-    {
-      "uri": "vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&host=www.apple.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#%F0%9F%87%B8%F0%9F%87%AC%20%F0%9F%94%A5Join%2BTelegram%3A%40Farah_VPN%F0%9F%9F%A3",
-      "ip": "163.128.99.186",
-      "city": "Singapore",
-      "isp": "Cyberjet PTE LTD",
-      "org": "Cyberjet PTE LTD",
-      "as": "AS154562 CYBERJET PTE LTD",
-      "tcp_ping_ms": 201.8,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 834.0
-      },
-      "real_latency_ms": 834.0
-    },
-    {
-      "uri": "vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21003?fp=firefox&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=f3602a3a1cf928b7&sni=www.cloudflare.com&type=tcp#SG",
-      "ip": "103.106.229.177",
-      "city": "Singapore",
-      "isp": "BrainStorm Network, Inc",
-      "org": "Oneprovider.com",
-      "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 197.3,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1098.9
-      },
-      "real_latency_ms": 1098.9
-    },
-    {
-      "uri": "vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?fp=firefox&host=www.cloudflare.com&path=%2F&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=a51c3ccb2320024a&sni=www.cloudflare.com&type=tcp#SG",
-      "ip": "103.106.229.177",
-      "city": "Singapore",
-      "isp": "BrainStorm Network, Inc",
-      "org": "Oneprovider.com",
-      "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 195.5,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1100.5
-      },
-      "real_latency_ms": 1100.5
-    },
-    {
-      "uri": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#SG",
-      "ip": "45.129.228.124",
-      "city": "Singapore",
-      "isp": "Catixs Ltd",
-      "org": "Soon Keat Neo",
-      "as": "AS48266 Catixs Ltd",
-      "tcp_ping_ms": 195.4,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1448.2
-      },
-      "real_latency_ms": 1448.2
+      "real_latency_ms": 1174.9
     }
   ]
 }
