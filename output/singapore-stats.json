@@ -1,51 +1,20 @@
 {
-  "generated_at_utc": 1797615624,
-  "raw_unique": 3915,
-  "resolved": 2935,
-  "geoip_singapore_after_cdn_filter": 41,
-  "tcp_alive": 26,
-  "real_xray_tested": 26,
-  "real_xray_alive": 5,
-  "published": 2,
+  "generated_at_utc": 1797630755,
+  "raw_unique": 3934,
+  "resolved": 2978,
+  "geoip_singapore_after_cdn_filter": 29,
+  "tcp_alive": 16,
+  "real_xray_tested": 16,
+  "real_xray_alive": 0,
+  "published": 0,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 27,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 19,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
-    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
+    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 99
   },
-  "servers": [
-    {
-      "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net",
-      "ip": "45.135.228.80",
-      "city": "Singapore",
-      "isp": "G-Core Labs S.A.",
-      "org": "GCL",
-      "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 205.2,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 790.5
-      },
-      "real_latency_ms": 790.5
-    },
-    {
-      "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@OutlineReleasedKey",
-      "ip": "45.135.228.80",
-      "city": "Singapore",
-      "isp": "G-Core Labs S.A.",
-      "org": "GCL",
-      "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 200.0,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 794.8
-      },
-      "real_latency_ms": 794.8
-    }
-  ]
+  "servers": []
 }
