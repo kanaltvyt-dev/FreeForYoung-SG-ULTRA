@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": 1797704295,
-  "raw_unique": 3989,
-  "resolved": 2968,
-  "geoip_singapore_after_cdn_filter": 29,
-  "tcp_alive": 20,
-  "real_xray_tested": 20,
-  "real_xray_alive": 5,
-  "published": 2,
+  "generated_at_utc": 1797717678,
+  "raw_unique": 3973,
+  "resolved": 3050,
+  "geoip_singapore_after_cdn_filter": 24,
+  "tcp_alive": 16,
+  "real_xray_tested": 16,
+  "real_xray_alive": 0,
+  "published": 0,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 18,
@@ -16,36 +16,5 @@
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
-  "servers": [
-    {
-      "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@OutlineReleasedKey",
-      "ip": "45.135.228.80",
-      "city": "Singapore",
-      "isp": "G-Core Labs S.A.",
-      "org": "GCL",
-      "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 167.5,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 697.5
-      },
-      "real_latency_ms": 697.5
-    },
-    {
-      "uri": "trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net",
-      "ip": "45.135.228.80",
-      "city": "Singapore",
-      "isp": "G-Core Labs S.A.",
-      "org": "GCL",
-      "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 168.0,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 702.0
-      },
-      "real_latency_ms": 702.0
-    }
-  ]
+  "servers": []
 }
