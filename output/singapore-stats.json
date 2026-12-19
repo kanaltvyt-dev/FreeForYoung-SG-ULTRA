@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": 1797630755,
-  "raw_unique": 3934,
-  "resolved": 2978,
-  "geoip_singapore_after_cdn_filter": 29,
-  "tcp_alive": 16,
-  "real_xray_tested": 16,
+  "generated_at_utc": 1797642744,
+  "raw_unique": 3970,
+  "resolved": 3012,
+  "geoip_singapore_after_cdn_filter": 34,
+  "tcp_alive": 22,
+  "real_xray_tested": 22,
   "real_xray_alive": 0,
   "published": 0,
   "source_stats": {
