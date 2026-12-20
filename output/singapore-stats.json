@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": 1797786779,
-  "raw_unique": 3946,
-  "resolved": 2974,
-  "geoip_singapore_after_cdn_filter": 25,
+  "generated_at_utc": 1797802126,
+  "raw_unique": 3952,
+  "resolved": 2943,
+  "geoip_singapore_after_cdn_filter": 21,
   "tcp_alive": 18,
   "real_xray_tested": 18,
   "real_xray_alive": 0,
@@ -14,7 +14,7 @@
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
-    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 99
+    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
   "servers": []
 }
