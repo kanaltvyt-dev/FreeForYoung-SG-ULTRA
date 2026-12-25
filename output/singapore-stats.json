@@ -1,66 +1,20 @@
 {
-  "generated_at_utc": 1798220398,
-  "raw_unique": 3970,
-  "resolved": 3231,
-  "geoip_singapore_after_cdn_filter": 30,
-  "tcp_alive": 26,
-  "real_xray_tested": 26,
-  "real_xray_alive": 3,
-  "published": 3,
+  "generated_at_utc": 1798238958,
+  "raw_unique": 2384,
+  "resolved": 1498,
+  "geoip_singapore_after_cdn_filter": 0,
+  "tcp_alive": 0,
+  "real_xray_tested": 0,
+  "real_xray_alive": 0,
+  "published": 0,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 33,
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 316,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 10,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
-    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 97
+    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
-  "servers": [
-    {
-      "uri": "vless://e75a9a41-8a5b-4856-b374-cba1b4e31c38@203.27.106.51:443?fp=firefox&pbk=ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js&security=reality&sid=61c7ad85793e9bb4&sni=www.cloudflare.com&type=tcp#SG",
-      "ip": "203.27.106.51",
-      "city": "Singapore",
-      "isp": "GSL Networks Pty LTD",
-      "org": "GSL Networks Pty LTD",
-      "as": "AS137409 GSL Networks Pty LTD",
-      "tcp_ping_ms": 224.1,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 891.0
-      },
-      "real_latency_ms": 891.0
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.88:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#SG",
-      "ip": "178.83.114.88",
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "",
-      "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 223.0,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 917.9
-      },
-      "real_latency_ms": 917.9
-    },
-    {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.52:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#SG",
-      "ip": "178.83.114.52",
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "",
-      "as": "AS212238 Datacamp Limited",
-      "tcp_ping_ms": 224.1,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 928.0
-      },
-      "real_latency_ms": 928.0
-    }
-  ]
+  "servers": []
 }
