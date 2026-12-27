@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": 1798381625,
-  "raw_unique": 4012,
-  "resolved": 3141,
-  "geoip_singapore_after_cdn_filter": 10,
-  "tcp_alive": 10,
-  "real_xray_tested": 10,
-  "real_xray_alive": 0,
-  "published": 0,
+  "generated_at_utc": 1798400333,
+  "raw_unique": 3966,
+  "resolved": 3219,
+  "geoip_singapore_after_cdn_filter": 13,
+  "tcp_alive": 13,
+  "real_xray_tested": 13,
+  "real_xray_alive": 1,
+  "published": 1,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 47,
@@ -16,5 +16,21 @@
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
-  "servers": []
+  "servers": [
+    {
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.215.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC",
+      "ip": "155.117.215.16",
+      "city": "Singapore",
+      "isp": "",
+      "org": "",
+      "as": "",
+      "tcp_ping_ms": 208.6,
+      "real_test": {
+        "ok": true,
+        "successful_requests": 2,
+        "latency_ms": 798.8
+      },
+      "real_latency_ms": 798.8
+    }
+  ]
 }
