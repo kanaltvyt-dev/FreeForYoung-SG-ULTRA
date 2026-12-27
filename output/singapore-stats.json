@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": 1798400333,
-  "raw_unique": 3966,
-  "resolved": 3219,
+  "generated_at_utc": 1798415031,
+  "raw_unique": 3963,
+  "resolved": 3086,
   "geoip_singapore_after_cdn_filter": 13,
   "tcp_alive": 13,
   "real_xray_tested": 13,
@@ -18,19 +18,19 @@
   },
   "servers": [
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.215.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC",
-      "ip": "155.117.215.16",
+      "uri": "trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443/?type=tcp&security=tls&sni=43.156.36.253&allowInsecure=1&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC04%20%7C%20NetFreedom0%20",
+      "ip": "43.156.36.253",
       "city": "Singapore",
-      "isp": "",
-      "org": "",
-      "as": "",
-      "tcp_ping_ms": 208.6,
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "org": "Tencent Cloud Computing",
+      "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
+      "tcp_ping_ms": 225.2,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 798.8
+        "latency_ms": 1068.3
       },
-      "real_latency_ms": 798.8
+      "real_latency_ms": 1068.3
     }
   ]
 }
