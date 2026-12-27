@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": 1798355057,
-  "raw_unique": 2051,
-  "resolved": 1979,
-  "geoip_singapore_after_cdn_filter": 16,
-  "tcp_alive": 16,
-  "real_xray_tested": 16,
+  "generated_at_utc": 1798381625,
+  "raw_unique": 4012,
+  "resolved": 3141,
+  "geoip_singapore_after_cdn_filter": 10,
+  "tcp_alive": 10,
+  "real_xray_tested": 10,
   "real_xray_alive": 0,
   "published": 0,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
-    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": "ERROR: HTTP Error 503: Backend.max_conn reached",
+    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 47,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
-    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": "ERROR: HTTP Error 503: Backend.max_conn reached",
-    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": "ERROR: HTTP Error 503: Backend.max_conn reached"
+    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
+    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
   "servers": []
 }
