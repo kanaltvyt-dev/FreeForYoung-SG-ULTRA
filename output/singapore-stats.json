@@ -1,36 +1,20 @@
 {
-  "generated_at_utc": 1798415031,
-  "raw_unique": 3963,
-  "resolved": 3086,
-  "geoip_singapore_after_cdn_filter": 13,
-  "tcp_alive": 13,
-  "real_xray_tested": 13,
-  "real_xray_alive": 1,
-  "published": 1,
+  "generated_at_utc": 1798438181,
+  "raw_unique": 3935,
+  "resolved": 3069,
+  "geoip_singapore_after_cdn_filter": 0,
+  "tcp_alive": 0,
+  "real_xray_tested": 0,
+  "real_xray_alive": 0,
+  "published": 0,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
-    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 47,
+    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 42,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 12,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
-  "servers": [
-    {
-      "uri": "trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443/?type=tcp&security=tls&sni=43.156.36.253&allowInsecure=1&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC04%20%7C%20NetFreedom0%20",
-      "ip": "43.156.36.253",
-      "city": "Singapore",
-      "isp": "Shenzhen Tencent Computer Systems Company Limited",
-      "org": "Tencent Cloud Computing",
-      "as": "AS132203 Tencent Building, Kejizhongyi Avenue",
-      "tcp_ping_ms": 225.2,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 1068.3
-      },
-      "real_latency_ms": 1068.3
-    }
-  ]
+  "servers": []
 }
