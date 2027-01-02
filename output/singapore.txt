@@ -7,5 +7,3 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #ping-result: time
 trojan://UX82473651@45.135.228.80:443?security=tls&fp=chrome&sni=faithful-lemming.otter826.click#@OutlineReleasedKey
-vless://8673eeae-6eb2-4161-bc64-eae476d74990@sg-sg-003.superfast-vpn.com:443?security=reality&encryption=none&pbk=_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=2a51b55c#🇸🇬255130
-vless://8673eeae-6eb2-4161-bc64-eae476d74990@sg-sg-003.superfast-vpn.com:443?security=reality&encryption=none&pbk=_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=2a51b55c#🇸🇬SG-🚀@VPNine1

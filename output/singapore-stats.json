@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": 1798836570,
-  "raw_unique": 4015,
-  "resolved": 3265,
-  "geoip_singapore_after_cdn_filter": 16,
-  "tcp_alive": 10,
-  "real_xray_tested": 10,
-  "real_xray_alive": 3,
-  "published": 3,
+  "generated_at_utc": 1798854998,
+  "raw_unique": 3991,
+  "resolved": 3068,
+  "geoip_singapore_after_cdn_filter": 10,
+  "tcp_alive": 4,
+  "real_xray_tested": 4,
+  "real_xray_alive": 1,
+  "published": 1,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 28,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 8,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
@@ -24,43 +24,13 @@
       "isp": "G-Core Labs S.A.",
       "org": "GCL",
       "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 219.1,
+      "tcp_ping_ms": 197.3,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 893.8
+        "latency_ms": 799.8
       },
-      "real_latency_ms": 893.8
-    },
-    {
-      "uri": "vless://8673eeae-6eb2-4161-bc64-eae476d74990@sg-sg-003.superfast-vpn.com:443?security=reality&encryption=none&pbk=_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=2a51b55c#🇸🇬255130",
-      "ip": "103.106.229.96",
-      "city": "Singapore",
-      "isp": "BrainStorm Network, Inc",
-      "org": "Oneprovider.com",
-      "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 219.0,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 924.6
-      },
-      "real_latency_ms": 924.6
-    },
-    {
-      "uri": "vless://8673eeae-6eb2-4161-bc64-eae476d74990@sg-sg-003.superfast-vpn.com:443?security=reality&encryption=none&pbk=_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=2a51b55c#🇸🇬SG-🚀@VPNine1",
-      "ip": "103.106.229.96",
-      "city": "Singapore",
-      "isp": "BrainStorm Network, Inc",
-      "org": "Oneprovider.com",
-      "as": "AS136258 BrainStorm Network, Inc",
-      "tcp_ping_ms": 222.3,
-      "real_test": {
-        "ok": true,
-        "successful_requests": 2,
-        "latency_ms": 925.5
-      },
-      "real_latency_ms": 925.5
+      "real_latency_ms": 799.8
     }
   ]
 }
