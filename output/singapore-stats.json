@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": 1798854998,
-  "raw_unique": 3991,
-  "resolved": 3068,
-  "geoip_singapore_after_cdn_filter": 10,
-  "tcp_alive": 4,
-  "real_xray_tested": 4,
+  "generated_at_utc": 1798880452,
+  "raw_unique": 4018,
+  "resolved": 3339,
+  "geoip_singapore_after_cdn_filter": 15,
+  "tcp_alive": 9,
+  "real_xray_tested": 9,
   "real_xray_alive": 1,
   "published": 1,
   "source_stats": {
     "https://freenode.biz/api/featured?format=nsubscribe": 31,
-    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 28,
+    "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": 43,
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 2000,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 9,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt": 2000,
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt": 100
   },
@@ -24,13 +24,13 @@
       "isp": "G-Core Labs S.A.",
       "org": "GCL",
       "as": "AS199524 G-Core Labs S.A.",
-      "tcp_ping_ms": 197.3,
+      "tcp_ping_ms": 179.9,
       "real_test": {
         "ok": true,
         "successful_requests": 2,
-        "latency_ms": 799.8
+        "latency_ms": 737.3
       },
-      "real_latency_ms": 799.8
+      "real_latency_ms": 737.3
     }
   ]
 }
